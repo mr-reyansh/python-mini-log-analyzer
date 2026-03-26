@@ -1,0 +1,10 @@
+2023-10-01 10:00:00 INFO User login successful: user1 from 192.168.1.1
+2023-10-01 10:05:00 WARNING Failed login attempt: user2 from 192.168.1.2
+2023-10-01 10:10:00 ERROR Database connection failed
+2023-10-01 10:15:00 INFO File uploaded: report.pdf
+2023-10-01 10:20:00 ATTACK Detected potential SQL injection from 10.0.0.1
+2023-10-01 10:25:00 WARNING High CPU usage detected
+2023-10-01 10:30:00 INFO Backup completed
+2023-10-01 10:35:00 ERROR Network timeout
+2023-10-01 10:40:00 ATTACK Malware signature detected from 172.16.0.1
+2023-10-01 10:45:00 INFO System update applied
